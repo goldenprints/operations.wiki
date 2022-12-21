@@ -1,0 +1,1 @@
+This folder outlines sections on how to manage the website and inksoft details. Basically just has instructions on how to use the inksoft platform and make changes to it.
