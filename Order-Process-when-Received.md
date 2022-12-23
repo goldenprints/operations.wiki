@@ -23,11 +23,11 @@ If it's not done correctly, add a comment on the order and cancel the order - pr
 3. mark the POs "as received" because contract printers will take care of it
 5. Mark the orders as "ready to ship"
 
-## 5. JOB on Production
+## 5. Create Production Job B
 1. select all the production cards (designs) that are related to the order
-2. create a new job for each order and the job title should include the order number - the job should be assigned to the correct contract printer schedule
+2. create a new job for each order and the job title should include the order number - the job should be assigned to the correct contract printer workflow
 
-# Order State Schedule
+# Order State Scheduled
 1. Go the the job associated with that order
 2. check emails and update job based on order - add comments and notes to order/job as you go
 3. reach out to contract printer if necessary
