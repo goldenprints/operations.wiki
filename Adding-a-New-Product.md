@@ -14,6 +14,7 @@ adding a new product can be a bit complicated so this page goes on all the thing
 3. Make sure you can buy blanks
 4. Choose the correct color for default
 5. add print regions correctly - if not available make sure to add the region (eg. sleeve)
-6. for each color - change the color type to the appropriate one (light, dark, etc...)
+6. Remove colors that don't have pictures
+7. for each color - change the color type to the appropriate one (light, dark, etc...)
   1. shortcut - select just the lights, assign them the color light and also change their screen print and dtg pricing to light
-7. Add quick quote option
+
