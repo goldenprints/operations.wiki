@@ -36,7 +36,3 @@ If it's not done correctly, add a comment on the order and cancel the order - pr
 # Order State: Ready to Ship
 1. If contract printer just needs confirmation, send confirmation and mark order as shipped - add tracking number of contract printer has one
 
-
-TODO:
-per email we receive - auto move them to the correct folder
-create a separate email for orders
