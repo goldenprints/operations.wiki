@@ -1,8 +1,3 @@
-# Overall
-## 1. Checking for Orders
-Log into Golden Prints Inksoft and check the "orders" page
-You should look at all the orders with the status "new"
-
 # Order State New
 ## 1. Verify Order and Validate
 [] No copy right on designs
