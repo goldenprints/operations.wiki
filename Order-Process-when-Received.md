@@ -1,8 +1,8 @@
 # Order State New
 ## 1. Verify Order and Validate
-[] No copy right on designs
-[] Payment for order is complete
-[] Print regions are reasonable
+1. No copy right on designs
+2. Payment for order is complete
+3. Print regions are reasonable
 If it's not done correctly, add a comment on the order and cancel the order - provide an appropriate reason and comment
 
 ## 2. Figure out Details of Printing
