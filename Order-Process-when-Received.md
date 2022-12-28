@@ -19,13 +19,12 @@ If it's not done correctly, add a comment on the order and cancel the order - pr
 ## 4. Purchasing - After above steps have been complete for all orders
 1. go to purchasing tag and see what items we need to purchase.
 2. Go purchase separately for each order - combine only if shipping costs are required - note down tracking num, reference number, expected delivery date
-3. create a PO for the shirts available - split by order if you can - make sure whatever you added in the PO IS PURCHASED
-3. mark the POs "as received" because contract printers will take care of it
-5. Mark the orders as "ready to ship"
+3. create a PO for the shirts available - split by order if you can (search by order num in the search to do so) - make sure whatever you added in the PO IS PURCHASED
+3. mark the POs "as received" because contract printers will take care of it (will add a shipment received section to production)
 
-## 5. Create Production Job B
+## 5. Create Production Job (TODO: move this to before "contract printer reachout" if can create before purchasing)
 1. select all the production cards (designs) that are related to the order
-2. create a new job for each order and the job title should include the order number - the job should be assigned to the correct contract printer workflow
+2. create a new job for each order and the job title should include the order number (can group by "order" on the stage) - the job should be assigned to the correct contract printer workflow
 
 # Order State Scheduled
 1. Go the the job associated with that order
