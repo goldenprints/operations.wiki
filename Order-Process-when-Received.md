@@ -18,7 +18,7 @@ If it's not done correctly, add a comment on the order and cancel the order - pr
 
 ## 4. Purchasing - After above steps have been complete for all orders
 1. go to purchasing tag and see what items we need to purchase.
-2. Go purchase separately for each order - combine only if shipping costs are required - note down tracking num, reference number, expected delivery date
+2. Go purchase separately for each order (make sure PO for purchase matches PO or print order sent to printer) - combine only if shipping costs are required - note down tracking num, reference number, expected delivery date
 3. create a PO for the shirts available - split by order if you can (search by order num in the search to do so) - make sure whatever you added in the PO IS PURCHASED
 3. mark the POs "as received" because contract printers will take care of it (will add a shipment received section to production)
 
