@@ -11,9 +11,10 @@ If it's not done correctly, add a comment on the order and cancel the order - pr
 2. Figure out which T-Shirt supplier to go with based on cheapest price - account for shipping as well
 3. Note this in the comments section of each order
 
-## 3. Contract Printer Reachout
+## 3. Contract Printer Reachout 
+note: sometimes contract printer has already been reached out to so ignore step 1 but follow step 2 to place the email in the correct folder
 1. Send an email with the following template : <insert wiki for contract printer template>
-2. Add the email to the appropriate folder - one folder per contract printer
+2. Add the email to the appropriate folder - one folder month per order - put order number on folder
 3. add a comment on the order with contract printer used
 
 ## 4. Purchasing - After above steps have been complete for all orders
