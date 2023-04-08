@@ -3,6 +3,7 @@
 1. No copy right on designs
 2. Payment for order is complete
 3. Print regions are reasonable
+4. Make sure it's there or add in shipping details and phone number, name, etc...
 
 If it's not done correctly, add a comment on the order and cancel the order - provide an appropriate reason and comment
 
